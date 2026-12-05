@@ -1,1 +1,1 @@
-![](./profile-summary-card-output/github_dark/0-profile-details.svg)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=errrolm&theme=github_dark)
